@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bitmoxie</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Bitmoxie is where I share my tech ideas, mostly as open source code you can use.">
+<meta property="og:title" content="Bitmoxie">
+<meta property="og:description" content="Where I share my tech ideas, mostly as open source code you can use.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bitmoxie.com/">
+<meta name="theme-color" content="#ff6242">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="band">
+  <nav aria-label="Main">
+    <a href="#projects">Projects</a>
+    <a href="https://github.com/bitmoxie-dev">GitHub</a>
+  </nav>
+  <h1 aria-label="Bitmoxie"><svg class="bit" viewBox="0 0 10 7" aria-hidden="true"><path class="shade" transform="translate(.22 .22)" d="M0 0h.9v.9h-.9zM0 1h.9v.9h-.9zM0 2h.9v.9h-.9zM1 2h.9v.9h-.9zM2 2h.9v.9h-.9zM0 3h.9v.9h-.9zM3 3h.9v.9h-.9zM0 4h.9v.9h-.9zM3 4h.9v.9h-.9zM0 5h.9v.9h-.9zM3 5h.9v.9h-.9zM0 6h.9v.9h-.9zM1 6h.9v.9h-.9zM2 6h.9v.9h-.9zM5 0h.9v.9h-.9zM5 2h.9v.9h-.9zM5 3h.9v.9h-.9zM5 4h.9v.9h-.9zM5 5h.9v.9h-.9zM5 6h.9v.9h-.9zM8 0h.9v.9h-.9zM8 1h.9v.9h-.9zM7 2h.9v.9h-.9zM8 2h.9v.9h-.9zM9 2h.9v.9h-.9zM8 3h.9v.9h-.9zM8 4h.9v.9h-.9zM8 5h.9v.9h-.9zM8 6h.9v.9h-.9zM9 6h.9v.9h-.9z"/><path d="M0 0h.9v.9h-.9zM0 1h.9v.9h-.9zM0 2h.9v.9h-.9zM1 2h.9v.9h-.9zM2 2h.9v.9h-.9zM0 3h.9v.9h-.9zM3 3h.9v.9h-.9zM0 4h.9v.9h-.9zM3 4h.9v.9h-.9zM0 5h.9v.9h-.9zM3 5h.9v.9h-.9zM0 6h.9v.9h-.9zM1 6h.9v.9h-.9zM2 6h.9v.9h-.9zM5 0h.9v.9h-.9zM5 2h.9v.9h-.9zM5 3h.9v.9h-.9zM5 4h.9v.9h-.9zM5 5h.9v.9h-.9zM5 6h.9v.9h-.9zM8 0h.9v.9h-.9zM8 1h.9v.9h-.9zM7 2h.9v.9h-.9zM8 2h.9v.9h-.9zM9 2h.9v.9h-.9zM8 3h.9v.9h-.9zM8 4h.9v.9h-.9zM8 5h.9v.9h-.9zM8 6h.9v.9h-.9zM9 6h.9v.9h-.9z"/></svg><svg class="moxie" viewBox="0 0 23 7" aria-hidden="true"><path class="shade" transform="translate(.22 .22)" d="M0 2h.9v.9h-.9zM1 2h.9v.9h-.9zM2 2h.9v.9h-.9zM3 2h.9v.9h-.9zM0 3h.9v.9h-.9zM2 3h.9v.9h-.9zM4 3h.9v.9h-.9zM0 4h.9v.9h-.9zM2 4h.9v.9h-.9zM4 4h.9v.9h-.9zM0 5h.9v.9h-.9zM2 5h.9v.9h-.9zM4 5h.9v.9h-.9zM0 6h.9v.9h-.9zM2 6h.9v.9h-.9zM4 6h.9v.9h-.9zM7 2h.9v.9h-.9zM8 2h.9v.9h-.9zM6 3h.9v.9h-.9zM9 3h.9v.9h-.9zM6 4h.9v.9h-.9zM9 4h.9v.9h-.9zM6 5h.9v.9h-.9zM9 5h.9v.9h-.9zM7 6h.9v.9h-.9zM8 6h.9v.9h-.9zM11 2h.9v.9h-.9zM15 2h.9v.9h-.9zM12 3h.9v.9h-.9zM14 3h.9v.9h-.9zM13 4h.9v.9h-.9zM12 5h.9v.9h-.9zM14 5h.9v.9h-.9zM11 6h.9v.9h-.9zM15 6h.9v.9h-.9zM17 0h.9v.9h-.9zM17 2h.9v.9h-.9zM17 3h.9v.9h-.9zM17 4h.9v.9h-.9zM17 5h.9v.9h-.9zM17 6h.9v.9h-.9zM20 2h.9v.9h-.9zM21 2h.9v.9h-.9zM19 3h.9v.9h-.9zM22 3h.9v.9h-.9zM19 4h.9v.9h-.9zM20 4h.9v.9h-.9zM21 4h.9v.9h-.9zM22 4h.9v.9h-.9zM19 5h.9v.9h-.9zM20 6h.9v.9h-.9zM21 6h.9v.9h-.9zM22 6h.9v.9h-.9z"/><path d="M0 2h.9v.9h-.9zM1 2h.9v.9h-.9zM2 2h.9v.9h-.9zM3 2h.9v.9h-.9zM0 3h.9v.9h-.9zM2 3h.9v.9h-.9zM4 3h.9v.9h-.9zM0 4h.9v.9h-.9zM2 4h.9v.9h-.9zM4 4h.9v.9h-.9zM0 5h.9v.9h-.9zM2 5h.9v.9h-.9zM4 5h.9v.9h-.9zM0 6h.9v.9h-.9zM2 6h.9v.9h-.9zM4 6h.9v.9h-.9zM7 2h.9v.9h-.9zM8 2h.9v.9h-.9zM6 3h.9v.9h-.9zM9 3h.9v.9h-.9zM6 4h.9v.9h-.9zM9 4h.9v.9h-.9zM6 5h.9v.9h-.9zM9 5h.9v.9h-.9zM7 6h.9v.9h-.9zM8 6h.9v.9h-.9zM11 2h.9v.9h-.9zM15 2h.9v.9h-.9zM12 3h.9v.9h-.9zM14 3h.9v.9h-.9zM13 4h.9v.9h-.9zM12 5h.9v.9h-.9zM14 5h.9v.9h-.9zM11 6h.9v.9h-.9zM15 6h.9v.9h-.9zM17 0h.9v.9h-.9zM17 2h.9v.9h-.9zM17 3h.9v.9h-.9zM17 4h.9v.9h-.9zM17 5h.9v.9h-.9zM17 6h.9v.9h-.9zM20 2h.9v.9h-.9zM21 2h.9v.9h-.9zM19 3h.9v.9h-.9zM22 3h.9v.9h-.9zM19 4h.9v.9h-.9zM20 4h.9v.9h-.9zM21 4h.9v.9h-.9zM22 4h.9v.9h-.9zM19 5h.9v.9h-.9zM20 6h.9v.9h-.9zM21 6h.9v.9h-.9zM22 6h.9v.9h-.9z"/></svg></h1>
+  <p>Bitmoxie is where I share my tech ideas, mostly as open source code you can use.</p>
+</header>
+
+<main class="band" id="projects">
+  <h2>Open source projects</h2>
+
+  <!-- To add a project, copy one <article> block and change its text and link. -->
+  <article>
+    <div>
+      <h3>Monorepo Build Release Plugin</h3>
+      <p>Stop rebuilding your whole monorepo for every change. This Gradle plugin uses your git history and project dependencies to build and release only what’s affected.</p>
+      <p class="facts">Gradle 7.0+, Java 17+, MIT license</p>
+      <a class="button" href="https://github.com/doug-hawley/monorepo-build-release-plugin">View on GitHub</a>
+    </div>
+    <figure>
+      <figcaption>Build only what a change affects</figcaption>
+      <p>You edit <code>:shared</code>. Two apps depend on it, so they build too. Every other project is skipped.</p>
+      <pre><code><b>./gradlew buildChanged</b>
+
+Affected projects: :shared, :app1, :app2
+
+&gt; Task :shared:build
+&gt; Task :app1:build
+&gt; Task :app2:build
+
+BUILD SUCCESSFUL</code></pre>
+    </figure>
+  </article>
+
+</main>
+
+<footer class="band">
+  <a href="https://github.com/bitmoxie-dev">github.com/bitmoxie-dev</a>
+</footer>
+
+</body>
+</html>
